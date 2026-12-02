@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 服务条款与退款
+    url: https://cloud.loomoya.com/terms#refunds
+    about: 退款与计费条款
+  - name: 安全问题
+    url: https://github.com/loomoya/cloud/blob/main/SECURITY.md
+    about: 漏洞请勿公开提交
+  - name: CLI 问题
+    url: https://github.com/loomoya/cli/issues
+    about: 命令行相关问题请到 cli 仓库
