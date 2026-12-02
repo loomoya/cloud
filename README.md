@@ -1,39 +1,44 @@
 # Loomoya Cloud
 
-> 一个 API Key，访问多个模型，预充值额度。
+**English** | [中文](./README.zh-CN.md)
 
-`cloud.loomoya.com` 的公开支持入口。这个仓库用于登记云端服务的问题、账号与计费相关咨询，
-以及对外说明服务边界。云端源码不开源。
+> One API key, many models, prepaid credits.
 
-## 服务内容
+Public support home for `cloud.loomoya.com`. Use this repository for service issues, account and
+billing questions, and public notes on what the service does and does not cover. The cloud source
+code is not open source.
 
-- **统一网关**：OpenAI 兼容接口，一个 Key 调用多个模型
-- **预付费额度**：按实际 token 用量结算，用多少扣多少，不订阅、不自动续费
-- **用量可见**：调用记录、模型、token 数与费用可在控制台查看
+## What you get
 
-## 价格
+- **Unified gateway** — OpenAI-compatible API, one key across multiple models
+- **Prepaid credits** — billed on actual token usage, no subscription and no auto-renewal
+- **Visible usage** — requests, models, token counts and cost are listed in the console
 
-定价与额度包见 https://cloud.loomoya.com/#packs （当前为 US$20 与 US$60 两档）。
-价格以页面显示为准；页面会标注每档到账额度与赠送说明。
+## Pricing
 
-## 退款
+Pricing and credit packs live at https://cloud.loomoya.com/#packs (currently US$20 and US$60).
+The page is the source of truth for each tier's credits and bonus terms.
 
-未使用的额度可在购买后 24 小时内申请全额退款；超过 24 小时或额度已被部分使用不予退款。
-因服务故障导致额度无法使用的，经核实后全额退款。完整条款见
-https://cloud.loomoya.com/terms#refunds 。
+## Refunds
 
-## 文档与入口
+Unused credits are fully refundable within 24 hours of purchase. After 24 hours, or once credits
+have been partially used, purchases are non-refundable. If a service failure prevents you from
+using your credits, we refund in full after verification. Full terms:
+https://cloud.loomoya.com/terms#refunds .
+
+## Links
 
 | | |
 | --- | --- |
-| 控制台 | https://cloud.loomoya.com |
-| 服务条款 | https://cloud.loomoya.com/terms |
-| 隐私政策 | https://cloud.loomoya.com/privacy |
+| Console | https://cloud.loomoya.com |
+| Terms | https://cloud.loomoya.com/terms |
+| Privacy | https://cloud.loomoya.com/privacy |
 | CLI | https://github.com/loomoya/cli |
 
-## 反馈
+## Feedback
 
-- 账号、额度、支付、API Key 问题：在本仓库开 Issue
-- 安全问题：**不要开公开 Issue**，见 [SECURITY.md](./SECURITY.md)
+- Account, credits, payments, API keys: open an issue here
+- Security issues: **do not open a public issue**, see [SECURITY.md](./SECURITY.md)
 
-提交 Issue 时请不要贴 API Key、完整邮箱或订单号，提供后四位或截图打码即可。
+Please never paste API keys, full email addresses or complete order IDs. The last four characters
+or a redacted screenshot is enough for us to locate your account.
